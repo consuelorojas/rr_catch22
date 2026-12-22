@@ -1,0 +1,50 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.DS_Store
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# jupyter notebooks
+.ipynb_checkpoints
+
+# ide
+.vscode/
+.idea/
+
+# logs
+logs/
+*.log
+
+#data
+data/mitdb/*
+datasets/
+*.tsv
+*.pkl
+*.pickle
+*.mp4
+
+
+# cache
+.cache/
+tmp/
+temp/
+
+# folders
+output/*
+
+# files

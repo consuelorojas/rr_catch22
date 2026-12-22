@@ -1,0 +1,24 @@
+
+axes.titlesize : 25
+axes.labelsize : 25
+
+lines.linewidth : 2.0
+lines.markersize : 8
+lines.linestyle : -
+
+
+xtick.labelsize : 22
+ytick.labelsize : 22
+
+legend.fontsize : 18
+legend.markerscale: 1
+legend.loc : "upper left"
+
+
+font.family : sans-serif
+
+
+grid.linestyle : -
+grid.alpha : 0.7
+
+mathtext.default : regular
